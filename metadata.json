@@ -1,0 +1,6 @@
+{
+  "name": "BLACKBOX",
+  "description": "Digital system investigation and observability lab for incident reconstruction, log analysis, trace waterfalls, service dependency graphs, statistical anomaly detection, and technical incident reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
